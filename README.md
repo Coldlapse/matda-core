@@ -6,6 +6,8 @@ This repository holds the two packages with no I/O: the operation model and the 
 
 Matda is in production at a company in Mexico, running its USD/MXN ledgers and monthly closings since 2026-11-30.
 
+> **About this repository.** This code is published so the design and tests can be read alongside the Matda project. It is not maintained as a library, and copying or reusing it is not recommended. No license is granted; all rights reserved.
+
 ## Packages
 
 | Package | What it is |
